@@ -1,0 +1,28 @@
+# Maven build output
+/target/
+
+# Compiled Java files
+/bin/
+/build/
+
+# Eclipse settings
+/.settings/
+
+# IntelliJ files
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration containing credentials
+application-local.properties
+application-local.yml
+
+# Local database credentials
+application.properties
